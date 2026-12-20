@@ -55,7 +55,7 @@ version.
 3. Press PTT, wait for **TALK**, then speak.
 4. Click **ESCHER** again to go back to the mode you were in.
 
-WLAN MOD Level sets how strongly you modulate. Start at the setting above, and lower it if the
+WLAN MOD Level, in the radio's MOD Input menu, sets how strongly you modulate. Lower it if the
 other station says you sound distorted.
 
 Escher goes through the radio's normal FM audio here, so it needs a much stronger signal than
