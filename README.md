@@ -8,7 +8,7 @@ by Pieter Ibelings (N4IP)
 
 SpectraRemote runs an IC-7300MK2 or IC-705 over your home network. You get the
 radio's live spectrum and waterfall, its controls, and its audio both ways. FT8, JS8,
-SSTV and digital voice are built in, so there are no virtual audio cables to set up and
+APRS, SSTV and digital voice are built in, so there are no virtual audio cables to set up and
 no second program to run.
 
 I wrote it because my radio is in one part of the house and I'm usually in another.
@@ -48,10 +48,12 @@ It takes about ten minutes, once.
 
 ## What it does
 
-- **Tune by eye.** Click or scroll on the spectrum or waterfall.
+- **Tune by eye.** Click or scroll on the spectrum or waterfall. With **AUTO** on, the levels set
+  themselves: the spectrum stays on the screen and the noise stays dark.
 - **Run the radio.** Bands, modes, filters, split, power, tuner and meters on one screen.
 - **Talk** with your Mac's microphone.
 - **Work FT8 and JS8** without another program.
+- **Use [APRS](#aprs)** on 2 meters with the IC-705: a map, weather, beacons and messages.
 - **See where the band is open**, worked out from the FT8 stations you hear.
 - **Talk in digital voice:** [RADE V1 and V2, Mondrian 1 and Escher 1](#digital-voice), with
   nothing else to install.
@@ -77,6 +79,25 @@ Both **transmit as soon as you click**, then go back to receive by themselves. F
 wide as a voice signal, about 2.4 kHz, so the other station needs to zoom in to read it. If the
 letters come out upside down, their waterfall scrolls the other way: switch between "Newest at
 top" and "Newest at bottom" in Settings.
+
+## APRS
+
+Click **APRS** and the app puts the IC-705 on 144.390 MHz, the North American channel, in the right
+mode. You can pick another channel. The stations you hear show up on a map and in a list, with their
+distance, weather reports and the packets themselves. When you leave APRS, the radio goes back to
+where it was.
+
+- **Beacon** sends your position once. Click the gear next to it to enter where you are, how exactly
+  to show it (about a mile unless you change it), your symbol and a comment. You can also have it sent every 10, 30 or
+  60 minutes. That is off each time you start the app.
+- **Messages** go to one station and are repeated, up to four times in all, until that station confirms.
+  The app can confirm messages sent to you by itself, if you turn that on.
+
+The app waits until it hears no other packets before it sends. If you run APRS on more than one
+radio, give each one its own suffix, such as -7 or -9. Beacons are public and end up on sites such
+as [aprs.fi](https://aprs.fi).
+
+The IC-7300MK2 doesn't have 2 meters, so APRS is for the IC-705.
 
 ## Digital voice
 
