@@ -1,0 +1,28 @@
+SpectraRemote License
+Copyright (c) 2026 Pieter Ibelings (N4IP). All rights reserved.
+
+1. You may install and use SpectraRemote free of charge, on any number of your
+   own Macs, for personal, non-commercial purposes. Amateur radio use,
+   including by clubs and schools, is non-commercial.
+
+2. You may not, without written permission:
+   - use it commercially, or as part of a paid product or service;
+   - sell, rent, repost, mirror or otherwise redistribute it. Share a link to
+     https://github.com/ibelinp/spectraremote instead;
+   - modify it, or reverse engineer it, except where the law allows this
+     regardless of this license.
+
+3. This license covers the version it came with. Each version stops working
+   180 days after it was built. Later versions may have different terms or a
+   price. No updates or support are promised.
+
+4. SpectraRemote includes open-source software under its own licenses, listed
+   in THIRD_PARTY.txt and in the app. Nothing here limits your rights under
+   those licenses.
+
+5. You are responsible for operating your station safely and legally,
+   including everything transmitted through SpectraRemote.
+
+6. SpectraRemote is provided "as is", without warranty of any kind, express or
+   implied. To the extent the law allows, the author is not liable for any
+   damage or loss arising from its use, including damage to equipment.
