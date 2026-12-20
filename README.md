@@ -47,8 +47,8 @@ It takes about ten minutes, once.
 - **Talk** with your Mac's microphone.
 - **Work FT8 and JS8** without another program.
 - **See where the band is open**, worked out from the FT8 stations you hear.
-- **Use digital voice:** FreeDV RADE, plus two of my own, Mondrian for HF and
-  [Escher](https://github.com/ibelinp/escher-vocoder-demo) for FM.
+- **Talk in digital voice:** [RADE V1 and V2, Mondrian and Escher](#digital-voice), with
+  nothing else to install.
 - **Send and receive SSTV pictures.**
 - **Record** what you hear as a WAV file.
 - **Identify** with one click, in Morse or [drawn on the waterfall](#the-id-buttons).
@@ -72,15 +72,53 @@ wide as a voice signal, about 2.4 kHz, so the other station needs to zoom in to 
 letters come out upside down, their waterfall scrolls the other way: switch between "Newest at
 top" and "Newest at bottom" in Settings.
 
-## What's still experimental
+## Digital voice
 
-| | |
-|---|---|
-| IC-705 | Works, but newer and less tested than the IC-7300MK2 |
-| Escher | Receives on the air. Transmit is not confirmed yet |
-| Mondrian | New, so expect changes |
-| FT8 transmit | Goes out on the air, but I haven't finished a contact with it yet |
-| SSTV | Not yet proven on the air |
+Three kinds are built in, all for both receive and transmit. Click one, and when a signal
+comes in you hear the voice instead of the radio's audio. To talk, hold PTT as usual. In
+Mondrian and Escher, wait for the green **TALK** light first: it means the other station has
+had time to lock on.
+
+| | Where | Who you can talk to |
+|---|---|---|
+| **RADE V1 and V2** | HF, on SSB | anyone using FreeDV RADE |
+| **Mondrian** | HF, on SSB | other Mondrian stations |
+| **Escher** | FM, on 10 meters and up | other Escher stations |
+
+For Mondrian and Escher, both stations need the same version.
+
+### RADE V1 and V2
+
+[RADE](https://freedv.org) is the FreeDV project's digital voice, which uses a neural network
+to send clear speech in less space than SSB. SpectraRemote listens for V1 and V2 at the same
+time and shows which one it's hearing, so there's nothing to choose on receive. For
+transmit, you pick:
+
+- **V1** is what most FreeDV stations use. It sends your callsign at the end of each over.
+- **V2** is the newer version. It doesn't carry a callsign, so give yours by voice.
+
+Tick **REPORT** to show your station on the public
+[FreeDV Reporter](https://qso.freedv.org) list while RADE is on. It's off until you do.
+
+### Mondrian
+
+Mondrian is my own neural digital voice for HF. It fits in an ordinary SSB channel, about
+2.4 kHz wide, and carries a much wider voice than SSB does. Your callsign and grid go out along with
+your voice, so the other station sees who is talking.
+
+### Escher
+
+[Escher](https://github.com/ibelinp/escher-vocoder-demo) is my neural digital voice for FM: 10
+and 6 meters on both radios, plus 2 meters and 70 cm on the IC-705. It sends your callsign
+and grid too. Click ESCHER, and the app puts the radio in FM for you.
+
+**You won't get Escher's full performance here.** It was designed for a software-defined radio,
+working directly on the raw signal. These radios don't offer that over the network, so
+SpectraRemote has to go through the radio's normal FM audio, both ways. It works, but
+it needs a much stronger signal than Escher does with an SDR. The weak-signal results on the
+Escher page are for an SDR, so don't expect them from this setup.
+
+## On the air
 
 You are the control operator. Keep an eye on the radio when you transmit, start with low
 power, and don't leave it unattended.

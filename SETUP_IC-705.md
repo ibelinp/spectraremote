@@ -46,7 +46,8 @@ microphone and DATA off uses the radio's own.
 
 ## Trying Escher
 
-Escher is digital voice for FM channels, on 10 m and up. Both stations need it.
+Escher is digital voice for FM channels, on 10 m and up. Both stations need it, in the same
+version.
 
 1. Tune to a clear FM simplex frequency. The app's 2 m button lands on 144.174, which is for
    FT8, so move away from there first.
@@ -54,5 +55,8 @@ Escher is digital voice for FM channels, on 10 m and up. Both stations need it.
 3. Press PTT, wait for **TALK**, then speak.
 4. Click **ESCHER** again to go back to the mode you were in.
 
-Transmitting from the IC-705 isn't confirmed yet, and the best WLAN MOD Level hasn't been
-measured. If you try it, I'd like to hear how it went.
+WLAN MOD Level sets how strongly you modulate. Start at the setting above, and lower it if the
+other station says you sound distorted.
+
+Escher goes through the radio's normal FM audio here, so it needs a much stronger signal than
+it does with a software-defined radio. [Why](README.md#escher).
