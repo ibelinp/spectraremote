@@ -82,8 +82,8 @@ had time to lock on.
 | | Where | Who you can talk to |
 |---|---|---|
 | **RADE V1 and V2** | HF, on SSB | anyone using FreeDV RADE |
-| **Mondrian** | HF, on SSB | other Mondrian stations |
-| **Escher** | FM, on 10 meters and up | other Escher stations |
+| **[Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** | HF, on SSB | other Mondrian stations |
+| **[Escher](https://ibelinp.github.io/escher-vocoder-demo/)** | FM, on 10 meters and up | other Escher stations |
 
 For Mondrian and Escher, both stations need the same version.
 
@@ -102,15 +102,27 @@ Tick **REPORT** to show your station on the public
 
 ### Mondrian
 
-Mondrian is my own neural digital voice for HF. It fits in an ordinary SSB channel, about
-2.4 kHz wide, and carries a much wider voice than SSB does. Your callsign and grid go out along with
-your voice, so the other station sees who is talking.
+Mondrian is my own neural digital voice for HF. One neural network turns your voice into
+a signal, and a second one at the other end turns it back into speech. It goes out as an ordinary
+SSB transmission about 2.4 kHz wide, and comes back as clear, full speech with no hiss. As the signal
+fades, the voice gets rougher little by little instead of cutting out. It tunes
+itself within about 200 Hz, and your callsign and grid go out along with your voice.
+
+**[Hear Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** next to SSB and RADE ·
+[About it, and a Mac demo](https://github.com/ibelinp/mondrian-vocoder-demo) ·
+[Code](https://github.com/ibelinp/mondrian-vocoder)
 
 ### Escher
 
-[Escher](https://github.com/ibelinp/escher-vocoder-demo) is my neural digital voice for FM: 10
-and 6 meters on both radios, plus 2 meters and 70 cm on the IC-705. It sends your callsign
-and grid too. Click ESCHER, and the app puts the radio in FM for you.
+Escher is the same idea for FM: 10 and 6 meters on both radios, plus 2 meters and 70 cm
+on the IC-705. The network steers the FM signal directly, so it fits an ordinary FM channel
+and any FM transmitter can send it at full power. You get a fuller voice than FM, with no hiss and no squelch
+tail, and your callsign and grid go out with it. Click ESCHER, and the app puts the
+radio in FM for you.
+
+**[Hear Escher](https://ibelinp.github.io/escher-vocoder-demo/)** next to ordinary FM ·
+[About it, and a Mac demo](https://github.com/ibelinp/escher-vocoder-demo) ·
+[Code](https://github.com/ibelinp/escher-vocoder)
 
 **You won't get Escher's full performance here.** It was designed for a software-defined radio,
 working directly on the raw signal. These radios don't offer that over the network, so
