@@ -28,6 +28,12 @@ the top of the window, and the latest version is on this page. Updating keeps yo
 - a Mac with Apple silicon (M1 or later) and macOS 14 or later
 - an **IC-7300MK2** on Ethernet, or an **IC-705** on Wi-Fi
 
+**About the IC-705 and Wi-Fi:** Wi-Fi is the IC-705's only network connection, so some packets
+get dropped on the way. You may hear short gaps, and your transmit audio can break up, which is most
+noticeable in digital voice. The app asks for lost packets again, but it can't save them all. Keep the radio
+close to your Wi-Fi access point, and raise the TX buffer in Connect if it still breaks up.
+The IC-7300MK2 uses a cable, so it doesn't have this problem.
+
 The original IC-7300 has no network port, so it won't work. Neither will a USB cable.
 
 ## Set up the radio

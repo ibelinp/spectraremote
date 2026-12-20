@@ -42,7 +42,7 @@ microphone and DATA off uses the radio's own.
 | Login refused | Upper and lower case in the user ID |
 | PTT works but no audio goes out | DATA on, and DATA MOD to WLAN |
 | Received audio cuts in and out | AF SQL to OFF (Open) |
-| Transmit audio breaks up | Move the radio closer to the Wi-Fi, or raise the TX buffer in Connect |
+| Transmit audio breaks up | Dropped Wi-Fi packets. Move the radio closer to the access point, or raise the TX buffer in Connect |
 
 ## Trying Escher
 
