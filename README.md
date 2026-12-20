@@ -47,7 +47,7 @@ It takes about ten minutes, once.
 - **Talk** with your Mac's microphone.
 - **Work FT8 and JS8** without another program.
 - **See where the band is open**, worked out from the FT8 stations you hear.
-- **Talk in digital voice:** [RADE V1 and V2, Mondrian and Escher](#digital-voice), with
+- **Talk in digital voice:** [RADE V1 and V2, Mondrian 1 and Escher 1](#digital-voice), with
   nothing else to install.
 - **Send and receive SSTV pictures.**
 - **Record** what you hear as a WAV file.
@@ -85,7 +85,9 @@ had time to lock on.
 | **[Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** | HF, on SSB | other Mondrian stations |
 | **[Escher](https://ibelinp.github.io/escher-vocoder-demo/)** | FM, on 10 meters and up | other Escher stations |
 
-For Mondrian and Escher, both stations need the same version.
+Mondrian and Escher have numbers, as RADE does. This version has **Mondrian 1** and
+**Escher 1**, and the panel shows the number. Stations with the same number can talk to each
+other, whatever program they use.
 
 ### RADE V1 and V2
 

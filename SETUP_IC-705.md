@@ -46,8 +46,8 @@ microphone and DATA off uses the radio's own.
 
 ## Trying Escher
 
-Escher is digital voice for FM channels, on 10 m and up. Both stations need it, in the same
-version.
+Escher is digital voice for FM channels, on 10 m and up. Both stations need the same
+number; this is Escher 1.
 
 1. Tune to a clear FM simplex frequency. The app's 2 m button lands on 144.174, which is for
    FT8, so move away from there first.
