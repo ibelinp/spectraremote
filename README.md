@@ -13,7 +13,7 @@ no second program to run.
 
 I wrote it because my radio is in one part of the house and I'm usually in another.
 
-![SpectraRemote on 20 meters with Mondrian on, through an IC-7300MK2](images/main.png)
+![SpectraRemote on 20 meters with RADE on, through an IC-7300MK2](images/main.png)
 
 ## [Download for Mac](https://github.com/ibelinp/spectraremote/releases/latest/download/SpectraRemote.dmg)
 
