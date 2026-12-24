@@ -137,6 +137,10 @@ transmit, you pick:
 
 The panel shows the callsign of the station you're hearing.
 
+**Clean transmit (RADE V2)**, in Settings, keeps your V2 signal inside its own 1.1 to 1.9 kHz.
+RADE V2 on its own lets some splatter out right beside the signal, about 26 dB down; with this
+on it is about 88 dB down. It changes nothing else and is off until you turn it on.
+
 Tick **REPORT** to show your station on the public
 [FreeDV Reporter](https://qso.freedv.org) list while RADE is on. It's off until you do.
 
