@@ -59,7 +59,7 @@ look up the address.
 - **Work FT8 and JS8** without another program.
 - **Use [APRS](#aprs)** on 2 meters with the IC-705: a map, weather, beacons and messages.
 - **See where the band is open**, worked out from the FT8 stations you hear.
-- **Talk in digital voice:** [RADE V1 and V2, Mondrian 1 and Escher 1](#digital-voice), with
+- **Talk in digital voice:** [RADE V1 and V2, Mondrian 1, NORA and Escher 1](#digital-voice), with
   nothing else to install.
 - **Send and receive SSTV pictures.**
 - **Record** what you hear as a WAV file.
@@ -107,15 +107,16 @@ The IC-7300MK2 doesn't have 2 meters, so APRS is for the IC-705.
 
 ## Digital voice
 
-Three kinds are built in, all for both receive and transmit. Click one, and when a signal
+Four kinds are built in, all for both receive and transmit. Click one, and when a signal
 comes in you hear the voice instead of the radio's audio. To talk, hold PTT as usual. In
-Mondrian and Escher, wait for the green **TALK** light first: it means the other station has
+Mondrian, NORA and Escher, wait for the green **TALK** light first: it means the other station has
 had time to lock on.
 
 | | Where | Who you can talk to |
 |---|---|---|
 | **RADE V1 and V2** | HF, on SSB | anyone using FreeDV RADE |
 | **[Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** | HF, on SSB | other Mondrian stations |
+| **[NORA](https://github.com/ibelinp/nora-vocoder)** | HF, on SSB, narrower | other NORA stations |
 | **[Escher](https://ibelinp.github.io/escher-vocoder-demo/)** | FM, on 10 meters and up | other Escher stations |
 
 Mondrian and Escher have numbers, as RADE does. This version has **Mondrian 1** and
@@ -139,13 +140,13 @@ The panel shows the callsign of the station you're hearing.
 Tick **REPORT** to show your station on the public
 [FreeDV Reporter](https://qso.freedv.org) list while RADE is on. It's off until you do.
 
-### Callsigns and the station list in Mondrian and Escher
+### Callsigns and the station list in Mondrian, NORA and Escher
 
-Your callsign and grid go out with every Mondrian and Escher over. The panel shows the
+Your callsign and grid go out with every Mondrian, NORA and Escher over. The panel shows the
 station you're hearing in orange. An earlier one stays dimmed as "last:" until the new
 station's callsign comes through.
 
-Tick **REPORT** in the Mondrian or Escher panel to show your station on the
+Tick **REPORT** in the Mondrian, NORA or Escher panel to show your station on the
 [HF Digital Voice Reporter](https://hamdv.rfcake.com) list, with the stations you hear. It's
 off until you do.
 
@@ -160,6 +161,15 @@ itself within about 200 Hz, and your callsign and grid go out along with your vo
 **[Hear Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** next to SSB and RADE ·
 [About it, and a Mac demo](https://github.com/ibelinp/mondrian-vocoder-demo) ·
 [Code](https://github.com/ibelinp/mondrian-vocoder)
+
+### NORA
+
+NORA is a narrow experiment based on Mondrian: about 1.4 kHz wide instead of 2.4 kHz, for weak
+signals and crowded bands. **It is a signal of its own:** Mondrian stations can't hear NORA, and
+NORA can't hear them, so both ends must click NORA. Mondrian sounds better when there is room
+for it. Callsign, grid, TALK light and REPORT work as in Mondrian.
+
+[About it, and the code](https://github.com/ibelinp/nora-vocoder)
 
 ### Escher
 
