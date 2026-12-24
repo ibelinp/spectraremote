@@ -27,7 +27,7 @@ Older firmware has no Connection Type item.
 
 **Now turn the radio off and on.** Find its address in your router's list of devices. In
 SpectraRemote, click **Connect**, choose **IC-705**, and enter the address, port `50001`, and
-the user ID and password you just made. It helps to reserve that address in your router so it
+the user ID and password you just made. **Find** beside the address fills it in for you. It helps to reserve that address in your router so it
 doesn't change.
 
 **To talk from the Mac, turn DATA on.** With these settings, DATA on uses the Mac's

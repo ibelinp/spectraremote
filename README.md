@@ -44,13 +44,17 @@ time you open it, and the same steps are here:
 - [IC-7300MK2 setup](SETUP_IC-7300MK2.md)
 - [IC-705 setup](SETUP_IC-705.md)
 
-It takes about ten minutes, once.
+It takes about ten minutes, once. When it's done, click **Find** beside the address in
+SpectraRemote: it looks for Icom radios on your network and names them, so you don't have to
+look up the address.
 
 ## What it does
 
 - **Tune by eye.** Click or scroll on the spectrum or waterfall. With **AUTO** on, the levels set
   themselves: the spectrum stays on the screen and the noise stays dark.
 - **Run the radio.** Bands, modes, filters, split, power, tuner and meters on one screen.
+- **Shape the filter.** SHIFT and WIDTH slide and narrow the passband while you listen, and
+  **CENTER** puts it back.
 - **Talk** with your Mac's microphone.
 - **Work FT8 and JS8** without another program.
 - **Use [APRS](#aprs)** on 2 meters with the IC-705: a map, weather, beacons and messages.
@@ -75,7 +79,9 @@ Two buttons above PTT send your callsign for you. Enter your call in Settings fi
 *FFT ID for N4IP, on a simulated waterfall. It takes about five seconds to send, and a
 six-character call about seven.*
 
-Both **transmit as soon as you click**, then go back to receive by themselves. FFT ID is as
+Both **transmit as soon as you click**, then go back to receive by themselves. You can send
+FFT ID in any digital voice mode without turning it off: in Escher the radio goes to USB for
+the ID and back to FM afterwards. FFT ID is as
 wide as a voice signal, about 2.4 kHz, so the other station needs to zoom in to read it. If the
 letters come out upside down, their waterfall scrolls the other way: switch between "Newest at
 top" and "Newest at bottom" in Settings.
@@ -123,11 +129,25 @@ to send clear speech in less space than SSB. SpectraRemote listens for V1 and V2
 time and shows which one it's hearing, so there's nothing to choose on receive. For
 transmit, you pick:
 
-- **V1** is what most FreeDV stations use. It sends your callsign at the end of each over.
-- **V2** is the newer version. It doesn't carry a callsign, so give yours by voice.
+- **V2** is the one FreeDV 3.0 uses, and the app starts on it. It carries your callsign
+  all through each over.
+- **V1** is the earlier version, for stations that haven't moved to FreeDV 3.0 yet. It sends
+  your callsign at the end of each over.
+
+The panel shows the callsign of the station you're hearing.
 
 Tick **REPORT** to show your station on the public
 [FreeDV Reporter](https://qso.freedv.org) list while RADE is on. It's off until you do.
+
+### Callsigns and the station list in Mondrian and Escher
+
+Your callsign and grid go out with every Mondrian and Escher over. The panel shows the
+station you're hearing in orange. An earlier one stays dimmed as "last:" until the new
+station's callsign comes through.
+
+Tick **REPORT** in the Mondrian or Escher panel to show your station on the
+[HF Digital Voice Reporter](https://hamdv.rfcake.com) list, with the stations you hear. It's
+off until you do.
 
 ### Mondrian
 

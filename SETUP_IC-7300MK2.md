@@ -23,7 +23,7 @@ list. Settings in **bold** are the ones that usually cause trouble.
 
 Touch **QUICK MENU > IP Information** and note the IP address. In SpectraRemote, click
 **Connect**, choose **IC-7300MK2**, and enter the address, port `50001`, and the user ID and
-password you just made. It helps to reserve that address in your router so it doesn't change.
+password you just made. **Find** beside the address fills it in for you. It helps to reserve that address in your router so it doesn't change.
 
 ## If it doesn't work
 
