@@ -59,7 +59,7 @@ look up the address.
 - **Work FT8 and JS8** without another program.
 - **Use [APRS](#aprs)** on 2 meters with the IC-705: a map, weather, beacons and messages.
 - **See where the band is open**, worked out from the FT8 stations you hear.
-- **Talk in digital voice:** [RADE V1 and V2, Mondrian 1, NORA and Escher 1](#digital-voice), with
+- **Talk in digital voice:** [RADE V1 and V2, Mondrian 1, NORA V1 and V2, and Escher 1](#digital-voice), with
   nothing else to install.
 - **Send and receive SSTV pictures.**
 - **Record** what you hear as a WAV file.
@@ -116,7 +116,7 @@ had time to lock on.
 |---|---|---|
 | **RADE V1 and V2** | HF, on SSB | anyone using FreeDV RADE |
 | **[Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** | HF, on SSB | other Mondrian stations |
-| **[NORA](https://github.com/ibelinp/nora-vocoder)** | HF, on SSB, narrower | other NORA stations |
+| **[NORA V1 and V2](https://github.com/ibelinp/nora-vocoder)** | HF, on SSB, narrower | other NORA stations on the same version |
 | **[Escher](https://ibelinp.github.io/escher-vocoder-demo/)** | FM, on 10 meters and up | other Escher stations |
 
 Mondrian and Escher have numbers, as RADE does. This version has **Mondrian 1** and
@@ -168,10 +168,14 @@ itself within about 200 Hz, and your callsign and grid go out along with your vo
 
 ### NORA
 
-NORA is a narrow experiment based on Mondrian: about 1.4 kHz wide instead of 2.4 kHz, for weak
-signals and crowded bands. **It is a signal of its own:** Mondrian stations can't hear NORA, and
-NORA can't hear them, so both ends must click NORA. Mondrian sounds better when there is room
-for it. Callsign, grid, TALK light and REPORT work as in Mondrian.
+NORA is a narrow experiment based on Mondrian, for weak signals and crowded bands. It comes in
+two versions: **V2**, about 0.8 kHz wide, and **V1**, about 1.4 kHz. Mondrian is 2.4 kHz. Pick
+one with the **V1 / V2** switch in the NORA panel; it starts on V2.
+
+**Each is a signal of its own:** Mondrian stations can't hear NORA, and NORA V1 and V2 can't hear
+each other, so both ends must click NORA and choose the same version. Mondrian sounds better
+when there is room for it. Callsign, grid, TALK light and REPORT work as in Mondrian; the map
+shows which NORA you use.
 
 [About it, and the code](https://github.com/ibelinp/nora-vocoder)
 
