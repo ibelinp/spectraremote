@@ -6,7 +6,7 @@
 
 by Pieter Ibelings (N4IP)
 
-SpectraRemote runs an IC-7300MK2 or IC-705 over your home network. You get the
+SpectraRemote runs an IC-7300MK2, IC-705, IC-7610 or IC-7760 over your home network. You get the
 radio's live spectrum and waterfall, its controls, and its audio both ways. FT8, JS8,
 APRS, SSTV and digital voice are built in, so there are no virtual audio cables to set up and
 no second program to run.
@@ -26,13 +26,13 @@ the top of the window, and the latest version is on this page. Updating keeps yo
 **You need**
 
 - a Mac with Apple silicon (M1 or later) and macOS 14 or later
-- an **IC-7300MK2** on Ethernet, or an **IC-705** on Wi-Fi
+- an **IC-7300MK2**, **IC-7610** or **IC-7760** on Ethernet, or an **IC-705** on Wi-Fi
 
 **About the IC-705 and Wi-Fi:** Wi-Fi is the IC-705's only network connection, so some packets
 get dropped on the way. You may hear short gaps, and your transmit audio can break up, which is most
 noticeable in digital voice. The app asks for lost packets again, but it can't save them all. Keep the radio
 close to your Wi-Fi access point, and raise the TX buffer in Connect if it still breaks up.
-The IC-7300MK2 uses a cable, so it doesn't have this problem.
+The IC-7300MK2, IC-7610 and IC-7760 use a cable, so they don't have this problem.
 
 The original IC-7300 has no network port, so it won't work. Neither will a USB cable.
 
@@ -43,6 +43,12 @@ time you open it, and the same steps are here:
 
 - [IC-7300MK2 setup](SETUP_IC-7300MK2.md)
 - [IC-705 setup](SETUP_IC-705.md)
+- IC-7610 and IC-7760: the steps are in the app. On the IC-7760 the cable goes to the RF deck's
+  [LAN] port, not the controller.
+
+On the IC-7610 and IC-7760 the app checks the radio's transmit audio settings when it connects
+(LAN MOD Level, DATA OFF MOD and DATA1 MOD) and says if one would keep your audio off the air.
+On the IC-7610 it shows the main receiver's scope.
 
 It takes about ten minutes, once. When it's done, click **Find** beside the address in
 SpectraRemote: it looks for Icom radios on your network and names them, so you don't have to
