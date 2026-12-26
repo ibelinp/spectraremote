@@ -167,6 +167,10 @@ Mondrian and Escher have numbers, as RADE does. This version has **Mondrian 1** 
 **Escher 1**, and the panel shows the number. Stations with the same number can talk to each
 other, whatever program they use.
 
+Each panel shows what it hears on one steady line: a green light when locked, the version,
+the signal-to-noise ratio in dB, and a small LED meter of it: red when speech is breaking up,
+amber when it's usable, green when it's good.
+
 ### RADE V1 and V2
 
 [RADE](https://freedv.org) is the FreeDV project's digital voice, which uses a neural network
