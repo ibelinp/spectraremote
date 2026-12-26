@@ -59,6 +59,7 @@ look up the address.
 - **Tune by eye.** Click or scroll on the spectrum or waterfall. With **AUTO** on, the levels set
   themselves: the spectrum stays on the screen and the noise stays dark.
 - **Run the radio.** Bands, modes, filters, split, power, tuner and meters on one screen.
+  Right-click a filter button for every width the radio offers.
 - **Shape the filter.** SHIFT and WIDTH slide and narrow the passband while you listen, and
   **CENTER** puts it back.
 - **Talk** with your Mac's microphone.
@@ -69,6 +70,8 @@ look up the address.
   nothing else to install.
 - **Send and receive SSTV pictures.**
 - **Record** what you hear as a WAV file.
+- **Read and send CW** with a [decoder that copies every station in the passband](#cw) at once.
+- **Read what people say** in [live captions](#captions), translated into your language if you like.
 - **Identify** with one click, in Morse or [drawn on the waterfall](#the-id-buttons).
 
 ## The ID buttons
@@ -91,6 +94,41 @@ the ID and back to FM afterwards. FFT ID is as
 wide as a voice signal, about 2.4 kHz, so the other station needs to zoom in to read it. If the
 letters come out upside down, their waterfall scrolls the other way: switch between "Newest at
 top" and "Newest at bottom" in Settings.
+
+## CW
+
+Put the radio in CW and the CW panel opens in the main window. It finds every CW signal in the
+passband and decodes them all at once, each with its own copy of
+[DeepCW](https://github.com/e04/deepcw-engine), a neural Morse decoder that copies well into
+the noise. Text shows about two seconds after it's sent. Open the filter up to see more stations.
+
+- **Stations** are listed by their offset from your CW pitch and their strength. Click one to
+  read it. The station you're tuned to is always at the top.
+- **Tune to it** puts the chosen station on your CW pitch.
+- **Type and press Return** to send. The radio's own keyer sends it at the speed shown in the
+  panel; **Esc** stops it. Buttons send CQ, a call, 5NN, TU, your call and AGN?, and the
+  other station's call is picked out of what they sent.
+- What you send has its own TX line, apart from what you receive.
+- **BK-IN** (Off, Semi or Full) is set on the radio each time it goes to CW. It starts on
+  **Semi**, which keys the radio, and an amplifier, once per over. With Off the keyer won't
+  transmit.
+
+The **CW** button in the top bar opens and closes the panel in any mode.
+
+## Captions
+
+Click **CC** in the top bar for five lines of captions above the band buttons: what's being
+said, as text. It uses Apple's speech recognition on your Mac or iPad, so nothing is sent
+anywhere. In RADE, Mondrian, NORA and Escher it captions the decoded voice.
+
+- Spelled-out callsigns are written as calls: "November Four India Papa" shows as N4IP.
+- Click the language button on the strip to choose the language you **hear** and the
+  language to **show** it in. Hearing a German station and showing English, each sentence
+  is translated as it ends, also on the device. macOS downloads each language the first
+  time you use it.
+
+Captions need macOS 26 or later. A clear signal captions well; a weak, noisy one comes out
+rougher.
 
 ## APRS
 
