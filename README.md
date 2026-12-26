@@ -181,6 +181,11 @@ transmit, you pick:
 
 The panel shows the callsign of the station you're hearing.
 
+**V2EXP** sends the same V2 signal, but receives V2 with RADE2-RX, my own experimental
+receiver: a neural network that goes straight from the received carriers to speech. It hears
+the same stations, so you can switch between V2 and V2EXP while listening and compare. It
+reads the V2 callsign too.
+
 **Clean transmit (RADE V2)**, in Settings, keeps your V2 signal inside its own 1.1 to 1.9 kHz.
 RADE V2 on its own lets some splatter out right beside the signal, about 26 dB down; with this
 on it is about 88 dB down. It changes nothing else and is off until you turn it on.
