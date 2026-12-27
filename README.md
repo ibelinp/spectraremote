@@ -200,8 +200,9 @@ Tick **REPORT** to show your station on the public
 ### Callsigns and the station list in Mondrian, NORA and Escher
 
 Your callsign and grid go out with every Mondrian, NORA and Escher over. The panel shows the
-station you're hearing in orange. An earlier one stays dimmed as "last:" until the new
-station's callsign comes through.
+station you're hearing in orange, with its grid. In Mondrian and NORA it also shows how far away
+that is from your own grid (Settings → Station); hover over it for the bearing. An earlier
+station stays dimmed as "last:" until the new station's callsign comes through.
 
 Tick **REPORT** in the Mondrian, NORA or Escher panel to show your station on the
 [HF Digital Voice Reporter](https://hamdv.rfcake.com) list, with the stations you hear. It's
