@@ -82,15 +82,17 @@ Pick a band from the menu at the top of the FT8 panel and SpectraRemote tunes to
 frequency in USB-D, from 160 to 6 meters. Your own transmissions show in red in the list.
 
 Every contact goes into the log, with its date and time in UTC, and into an ADIF file you can
-import into QRZ, LoTW or your logbook. The **ADIF** button shows the file in Finder.
+import into QRZ, LoTW or your logbook. When a station answers with a report and never sends its
+grid, the grid heard from it earlier, usually in its CQ, goes into the log. The **ADIF** button shows the file in Finder.
 
 **Robot.** Turn on **Robot** and SpectraRemote calls CQ, answers the strongest station that
 calls you, completes the contact, logs it and calls CQ again. Its settings are under the button:
 
 - **GIVE UP:** how many times a message is repeated without an answer before the contact is
   dropped and CQ starts again.
-- **HUNT:** after this many unanswered CQs, call the strongest station heard calling CQ, then
-  go back to CQ. **CALLS** is how many times that station is called.
+- **HUNT:** after this many unanswered CQs, call a station heard calling CQ, then go back to
+  CQ. **CALLS** is how many times that station is called. **PICK** chooses the strongest or the
+  farthest, and **+73s** also calls stations heard finishing a contact with RR73 or 73.
 - **SKIP:** stations to leave out when hunting: the US, any continent (NA, SA, EU, AF, AS, OC),
   or prefixes you type. A station already in your log on that band is never called.
 - **STOP:** stop after a set time, or **Never**.
