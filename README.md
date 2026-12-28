@@ -91,11 +91,18 @@ calls you, completes the contact, logs it and calls CQ again. Its settings are u
   dropped and CQ starts again.
 - **HUNT:** after this many unanswered CQs, call the strongest station heard calling CQ, then
   go back to CQ. **CALLS** is how many times that station is called.
-- **SKIP:** stations to leave out when hunting: the US, Central America, South America, or
-  prefixes you type. A station already in your log on that band is never called.
+- **SKIP:** stations to leave out when hunting: the US, any continent (NA, SA, EU, AF, AS, OC),
+  or prefixes you type. A station already in your log on that band is never called.
 - **STOP:** stop after a set time, or **Never**.
 
 Everyone who calls you is answered. Halt, Clear or turning off Enable TX stops the robot.
+
+**Directed CQ.** The **CQ** row under the six messages picks what your CQ says: plain, **DX**, or a
+continent, so **AS** sends `CQ AS N4IP EM73`. Type your own word of up to four letters, such as
+POTA, in the box next to them.
+
+Continents come from AD1C's country file, the one WSJT-X and most loggers use. Drag the line
+between the decodes and the QSO to share the panel's width the way you like.
 
 ## The ID buttons
 
