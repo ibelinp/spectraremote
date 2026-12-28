@@ -63,7 +63,7 @@ look up the address.
 - **Shape the filter.** SHIFT and WIDTH slide and narrow the passband while you listen, and
   **CENTER** puts it back.
 - **Talk** with your Mac's microphone.
-- **Work FT8 and JS8** without another program.
+- **Work [FT8](#ft8) and JS8** without another program, by hand or with the FT8 robot.
 - **Use [APRS](#aprs)** on 2 meters with the IC-705: a map, weather, beacons and messages.
 - **See where the band is open**, worked out from the FT8 stations you hear.
 - **Talk in digital voice:** [RADE V1 and V2, Mondrian 1, NORA V1 and V2, and Escher 1](#digital-voice), with
@@ -73,6 +73,29 @@ look up the address.
 - **Read and send CW** with a [decoder that copies every station in the passband](#cw) at once.
 - **Read what people say** in [live captions](#captions), translated into your language if you like.
 - **Identify** with one click, in Morse or [drawn on the waterfall](#the-id-buttons).
+- **Connect other programs** through the [Bridge](#bridge): WSJT-X, loggers and anything that
+  speaks Hamlib's rigctld.
+
+## FT8
+
+Pick a band from the menu at the top of the FT8 panel and SpectraRemote tunes to its FT8
+frequency in USB-D, from 160 to 6 meters. Your own transmissions show in red in the list.
+
+Every contact goes into the log, with its date and time in UTC, and into an ADIF file you can
+import into QRZ, LoTW or your logbook. The **ADIF** button shows the file in Finder.
+
+**Robot.** Turn on **Robot** and SpectraRemote calls CQ, answers the strongest station that
+calls you, completes the contact, logs it and calls CQ again. Its settings are under the button:
+
+- **GIVE UP:** how many times a message is repeated without an answer before the contact is
+  dropped and CQ starts again.
+- **HUNT:** after this many unanswered CQs, call the strongest station heard calling CQ, then
+  go back to CQ. **CALLS** is how many times that station is called.
+- **SKIP:** stations to leave out when hunting: the US, Central America, South America, or
+  prefixes you type. A station already in your log on that band is never called.
+- **STOP:** stop after a set time, or **Never**.
+
+Everyone who calls you is answered. Halt, Clear or turning off Enable TX stops the robot.
 
 ## The ID buttons
 
@@ -251,10 +274,23 @@ SpectraRemote has to go through the radio's normal FM audio, both ways. It works
 it needs a much stronger signal than Escher does with an SDR. The weak-signal results on the
 Escher page are for an SDR, so don't expect them from this setup.
 
+## Bridge
+
+Turn on **Bridge** in the connection window and other programs can run the radio through
+SpectraRemote: control on port 4532 in Hamlib's rigctld dialect, and audio on port 4533. In
+WSJT-X, choose **Hamlib NET rigctl** with `localhost:4532`. Frequency, mode with DATA, PTT,
+split, VFO, power and the S, power and ALC meters all work. The Bridge comes back on by itself
+when SpectraRemote starts.
+
 ## On the air
 
 You are the control operator. Keep an eye on the radio when you transmit, start with low
 power, and don't leave it unattended.
+
+**Transmit time-out.** If the radio has been transmitting for 5 minutes without a break,
+SpectraRemote unkeys it and says so in the status bar. The time starts again at every
+key-down. Change it or turn it off in Settings → Audio. Also set the radio's own time-out
+timer, which still works if the network goes down.
 
 ## Coming: iPad
 
