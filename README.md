@@ -194,7 +194,7 @@ had time to lock on. In PACE you can talk at once.
 | **RADE V1 and V2** | HF, on SSB | anyone using FreeDV RADE |
 | **[Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** | HF, on SSB | other Mondrian stations |
 | **[NORA V1 and V2](https://github.com/ibelinp/nora-vocoder)** | HF, on SSB, narrower | other NORA stations on the same version |
-| **PACE** (preliminary) | HF, on SSB, 0.6 kHz wide | other PACE stations on the same version |
+| **PACE** | HF, on SSB, 0.6 kHz wide | other PACE stations on the same version |
 | **[Escher](https://ibelinp.github.io/escher-vocoder-demo/)** | FM, on 10 meters and up | other Escher stations |
 
 Mondrian and Escher have numbers, as RADE does. This version has **Mondrian 1** and
@@ -272,8 +272,8 @@ shows which NORA you use.
 ### PACE
 
 PACE is my newest digital voice for HF, only 0.6 kHz wide, sitting between 1200 and 1800 Hz
-in USB. It is a signal of its own: only other PACE stations hear it. It is **preliminary**:
-the voice may change once more, and both ends need the same version, shown in the PACE panel.
+in USB. It is a signal of its own: only other PACE stations hear it. Both ends need the same
+version, shown in the PACE panel.
 
 You can talk as soon as you key. When your callsign is due, PACE sends it first, holds your
 speech meanwhile and catches up in your pauses. The band is muted while a PACE signal is heard
