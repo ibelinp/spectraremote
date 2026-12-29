@@ -61,12 +61,13 @@ look up the address.
 - **Run the radio.** Bands, modes, filters, split, power, tuner and meters on one screen.
   Right-click a filter button for every width the radio offers.
 - **Shape the filter.** SHIFT and WIDTH slide and narrow the passband while you listen, and
-  **CENTER** puts it back.
+  **CENTER** puts it back. In USB and LSB, SHIFT shows the centre of what you hear in Hz, and
+  WIDTH reaches the widest filter, so you can set the passband without the FIL buttons.
 - **Talk** with your Mac's microphone.
 - **Work [FT8](#ft8) and JS8** without another program, by hand or with the FT8 robot.
 - **Use [APRS](#aprs)** on 2 meters with the IC-705: a map, weather, beacons and messages.
 - **See where the band is open**, worked out from the FT8 stations you hear.
-- **Talk in digital voice:** [RADE V1 and V2, Mondrian 1, NORA V1 and V2, and Escher 1](#digital-voice), with
+- **Talk in digital voice:** [RADE V1 and V2, Mondrian 1, NORA V1 and V2, PACE, and Escher 1](#digital-voice), with
   nothing else to install.
 - **Send and receive SSTV pictures.**
 - **Record** what you hear as a WAV file.
@@ -151,7 +152,7 @@ The **CW** button in the top bar opens and closes the panel in any mode.
 
 Click **CC** in the top bar for five lines of captions above the band buttons: what's being
 said, as text. It uses Apple's speech recognition on your Mac or iPad, so nothing is sent
-anywhere. In RADE, Mondrian, NORA and Escher it captions the decoded voice.
+anywhere. In RADE, Mondrian, NORA, PACE and Escher it captions the decoded voice.
 
 - Spelled-out callsigns are written as calls: "November Four India Papa" shows as N4IP.
 - Click the language button on the strip to choose the language you **hear** and the
@@ -183,16 +184,17 @@ The IC-7300MK2 doesn't have 2 meters, so APRS is for the IC-705.
 
 ## Digital voice
 
-Four kinds are built in, all for both receive and transmit. Click one, and when a signal
+Five kinds are built in, all for both receive and transmit. Click one, and when a signal
 comes in you hear the voice instead of the radio's audio. To talk, hold PTT as usual. In
 Mondrian, NORA and Escher, wait for the green **TALK** light first: it means the other station has
-had time to lock on.
+had time to lock on. In PACE you can talk at once.
 
 | | Where | Who you can talk to |
 |---|---|---|
 | **RADE V1 and V2** | HF, on SSB | anyone using FreeDV RADE |
 | **[Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** | HF, on SSB | other Mondrian stations |
 | **[NORA V1 and V2](https://github.com/ibelinp/nora-vocoder)** | HF, on SSB, narrower | other NORA stations on the same version |
+| **PACE** (preliminary) | HF, on SSB, 0.6 kHz wide | other PACE stations on the same version |
 | **[Escher](https://ibelinp.github.io/escher-vocoder-demo/)** | FM, on 10 meters and up | other Escher stations |
 
 Mondrian and Escher have numbers, as RADE does. This version has **Mondrian 1** and
@@ -200,8 +202,9 @@ Mondrian and Escher have numbers, as RADE does. This version has **Mondrian 1** 
 other, whatever program they use.
 
 Each panel shows what it hears on one steady line: a green light when locked, the version,
-the signal-to-noise ratio in dB, and a small LED meter of it: red when speech is breaking up,
-amber when it's usable, green when it's good.
+the signal-to-noise ratio in dB, and a small LED meter of it from -12 to +21 dB: red when
+speech is breaking up, amber when it's usable, green when it's good. While a signal is locked at
+least one LED is lit, however weak it is.
 
 ### RADE V1 and V2
 
@@ -229,14 +232,15 @@ on it is about 88 dB down. It changes nothing else and is off until you turn it 
 Tick **REPORT** to show your station on the public
 [FreeDV Reporter](https://qso.freedv.org) list while RADE is on. It's off until you do.
 
-### Callsigns and the station list in Mondrian, NORA and Escher
+### Callsigns and the station list in Mondrian, NORA, PACE and Escher
 
-Your callsign and grid go out with every Mondrian, NORA and Escher over. The panel shows the
+Your callsign and grid go out with every Mondrian, NORA and Escher over. PACE sends your
+callsign in front of an over when it hasn't gone out for 5 minutes, and in your pauses. The panel shows the
 station you're hearing in orange, with its grid. In Mondrian and NORA it also shows how far away
 that is from your own grid (Settings → Station); hover over it for the bearing. An earlier
 station stays dimmed as "last:" until the new station's callsign comes through.
 
-Tick **REPORT** in the Mondrian, NORA or Escher panel to show your station on the
+Tick **REPORT** in the Mondrian, NORA, PACE or Escher panel to show your station on the
 [HF Digital Voice Reporter](https://hamdv.rfcake.com) list, with the stations you hear. It's
 off until you do.
 
@@ -264,6 +268,16 @@ when there is room for it. Callsign, grid, TALK light and REPORT work as in Mond
 shows which NORA you use.
 
 [About it, and the code](https://github.com/ibelinp/nora-vocoder)
+
+### PACE
+
+PACE is my newest digital voice for HF, only 0.6 kHz wide, sitting between 1200 and 1800 Hz
+in USB. It is a signal of its own: only other PACE stations hear it. It is **preliminary**:
+the voice may change once more, and both ends need the same version, shown in the PACE panel.
+
+You can talk as soon as you key. When your callsign is due, PACE sends it first, holds your
+speech meanwhile and catches up in your pauses. The band is muted while a PACE signal is heard
+and for 2 seconds after it, and the map shows PACE stations in blue.
 
 ### Escher
 
