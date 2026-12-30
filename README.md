@@ -128,6 +128,11 @@ wide as a voice signal, about 2.4 kHz, so the other station needs to zoom in to 
 letters come out upside down, their waterfall scrolls the other way: switch between "Newest at
 top" and "Newest at bottom" in Settings.
 
+**BEEP**, next to them, adds a roger beep at the end of each over you talk on SSB, AM or FM. It
+plays a moment after your last word, just before the radio unkeys. Right-click it to choose
+the sound: a 1000 Hz beep, a two-tone, a rising chirp, or Morse K. It doesn't play in the digital
+voice modes, which can't carry a tone.
+
 ## CW
 
 Put the radio in CW and the CW panel opens in the main window. It finds every CW signal in the
@@ -272,12 +277,15 @@ shows which NORA you use.
 ### PACE
 
 PACE is my newest digital voice for HF, only 0.6 kHz wide, sitting between 1200 and 1800 Hz
-in USB. It is a signal of its own: only other PACE stations hear it. Both ends need the same
-version, shown in the PACE panel.
+in USB. It is a signal of its own: only other PACE stations hear it.
 
-You can talk as soon as you key. When your callsign is due, PACE sends it first, holds your
-speech meanwhile and catches up in your pauses. The band is muted while a PACE signal is heard
-and for 2 seconds after it, and the map shows PACE stations in blue.
+This is **PACE 1.0**, the released voice, shown as V1.0.0 in the PACE panel. Both stations
+need SpectraRemote 0.9.30 or later: 0.9.28 and 0.9.29 had an earlier voice that can't talk
+with 1.0.
+
+You can talk as soon as you key. Your callsign goes out by itself, in short bursts at the start
+and end of every over and in your pauses. The band is muted while a PACE signal is heard and for
+2 seconds after it, and the map shows PACE stations in blue.
 
 ### Escher
 
