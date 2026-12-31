@@ -211,6 +211,12 @@ the signal-to-noise ratio in dB, and a small LED meter of it from -12 to +21 dB:
 speech is breaking up, amber when it's usable, green when it's good. While a signal is locked at
 least one LED is lit, however weak it is.
 
+**FIND DV**, in the top-right corner of the spectrum, listens on USB for RADE, NORA, PACE and
+Mondrian, and shows which one is on the air: a bracket over the signal and a small tag with its
+name, how far off tune it is and a rough signal-to-noise ratio. It only shows what it hears, and
+never changes your mode, tuning or settings. It pauses while you transmit and is off until you
+turn it on.
+
 ### RADE V1 and V2
 
 [RADE](https://freedv.org) is the FreeDV project's digital voice, which uses a neural network
@@ -235,7 +241,9 @@ RADE V2 on its own lets some splatter out right beside the signal, about 26 dB d
 on it is about 88 dB down. It changes nothing else and is off until you turn it on.
 
 Tick **REPORT** to show your station on the public
-[FreeDV Reporter](https://qso.freedv.org) list while RADE is on. It's off until you do.
+[FreeDV Reporter](https://qso.freedv.org) list while RADE is on, and **HAMDV** to show it on the
+[HF Digital Voice Reporter](https://hamdv.rfcake.com) list. The two are separate, and both are
+off until you tick them.
 
 ### Callsigns and the station list in Mondrian, NORA, PACE and Escher
 
@@ -245,7 +253,7 @@ station you're hearing in orange, with its grid. In Mondrian and NORA it also sh
 that is from your own grid (Settings → Station); hover over it for the bearing. An earlier
 station stays dimmed as "last:" until the new station's callsign comes through.
 
-Tick **REPORT** in the Mondrian, NORA, PACE or Escher panel to show your station on the
+Tick **REPORT** in the Mondrian, NORA, PACE or Escher panel (**HAMDV** in RADE) to show your station on the
 [HF Digital Voice Reporter](https://hamdv.rfcake.com) list, with the stations you hear. It's
 off until you do.
 
