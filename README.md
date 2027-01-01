@@ -213,7 +213,8 @@ least one LED is lit, however weak it is.
 
 **FIND DV**, in the top-right corner of the spectrum, listens on USB for RADE, NORA, PACE and
 Mondrian, and shows which one is on the air: a bracket over the signal and a small tag with its
-name, how far off tune it is and a rough signal-to-noise ratio. It only shows what it hears, and
+name, how far off tune it is, a rough signal-to-noise ratio and how fast the signal fades, in Hz,
+from steady to very fast. It only shows what it hears, and
 never changes your mode, tuning or settings. It pauses while you transmit and is off until you
 turn it on.
 
@@ -320,6 +321,11 @@ SpectraRemote: control on port 4532 in Hamlib's rigctld dialect, and audio on po
 WSJT-X, choose **Hamlib NET rigctl** with `localhost:4532`. Frequency, mode with DATA, PTT,
 split, VFO, power and the S, power and ALC meters all work. The Bridge comes back on by itself
 when SpectraRemote starts.
+
+When a program keys the radio through the Bridge, the audio it sends on port 4533 goes on the
+air, in SSB and in the digital voice modes alike, and your microphone stays closed for that over.
+With `\audio_source speech`, port 4533 gives the decoded speech of a digital voice signal
+instead of the radio's audio.
 
 ## On the air
 
